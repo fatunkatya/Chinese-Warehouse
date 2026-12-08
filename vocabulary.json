@@ -1,0 +1,890 @@
+[
+  {
+    "id": "banana",
+    "han": "香蕉",
+    "pinyin": "xiāngjiāo",
+    "ru": "банан",
+    "category": "fruit",
+    "file": "assets/products/banana.webp"
+  },
+  {
+    "id": "peach",
+    "han": "桃子",
+    "pinyin": "táozi",
+    "ru": "персик",
+    "category": "fruit",
+    "file": "assets/products/peach.webp"
+  },
+  {
+    "id": "pear",
+    "han": "梨",
+    "pinyin": "lí",
+    "ru": "груша",
+    "category": "fruit",
+    "file": "assets/products/pear.webp"
+  },
+  {
+    "id": "plum",
+    "han": "李子",
+    "pinyin": "lǐzi",
+    "ru": "слива",
+    "category": "fruit",
+    "file": "assets/products/plum.webp"
+  },
+  {
+    "id": "mandarin",
+    "han": "橘子",
+    "pinyin": "júzi",
+    "ru": "мандарин",
+    "category": "fruit",
+    "file": "assets/products/mandarin.webp"
+  },
+  {
+    "id": "orange",
+    "han": "橙子",
+    "pinyin": "chéngzi",
+    "ru": "апельсин",
+    "category": "fruit",
+    "file": "assets/products/orange.webp"
+  },
+  {
+    "id": "kiwi",
+    "han": "猕猴桃",
+    "pinyin": "míhóutáo",
+    "ru": "киви",
+    "category": "fruit",
+    "file": "assets/products/kiwi.webp"
+  },
+  {
+    "id": "grapes-purple",
+    "han": "紫色的葡萄",
+    "pinyin": "zǐsè de pútao",
+    "ru": "фиолетовый виноград",
+    "category": "fruit",
+    "file": "assets/products/grapes-purple.webp"
+  },
+  {
+    "id": "grapes-green",
+    "han": "绿色的葡萄",
+    "pinyin": "lǜsè de pútao",
+    "ru": "зелёный виноград",
+    "category": "fruit",
+    "file": "assets/products/grapes-green.webp"
+  },
+  {
+    "id": "apple-red",
+    "han": "红色的苹果",
+    "pinyin": "hóngsè de píngguǒ",
+    "ru": "красное яблоко",
+    "category": "fruit",
+    "file": "assets/products/apple-red.webp"
+  },
+  {
+    "id": "apple-yellow",
+    "han": "黄色的苹果",
+    "pinyin": "huángsè de píngguǒ",
+    "ru": "жёлтое яблоко",
+    "category": "fruit",
+    "file": "assets/products/apple-yellow.webp"
+  },
+  {
+    "id": "apple-green",
+    "han": "绿色的苹果",
+    "pinyin": "lǜsè de píngguǒ",
+    "ru": "зелёное яблоко",
+    "category": "fruit",
+    "file": "assets/products/apple-green.webp"
+  },
+  {
+    "id": "bread",
+    "han": "面包",
+    "pinyin": "miànbāo",
+    "ru": "хлеб",
+    "category": "prepared_food",
+    "file": "assets/products/bread.webp"
+  },
+  {
+    "id": "egg",
+    "han": "鸡蛋",
+    "pinyin": "jīdàn",
+    "ru": "яйцо",
+    "category": "prepared_food",
+    "file": "assets/products/egg.webp"
+  },
+  {
+    "id": "milk",
+    "han": "牛奶",
+    "pinyin": "niúnǎi",
+    "ru": "молоко",
+    "category": "drink",
+    "file": "assets/drinks/milk.webp"
+  },
+  {
+    "id": "juice",
+    "han": "果汁",
+    "pinyin": "guǒzhī",
+    "ru": "сок",
+    "category": "drink",
+    "file": "assets/drinks/juice.webp"
+  },
+  {
+    "id": "soda",
+    "han": "汽水",
+    "pinyin": "qìshuǐ",
+    "ru": "лимонад",
+    "category": "drink",
+    "file": "assets/drinks/soda.webp"
+  },
+  {
+    "id": "tea",
+    "han": "茶",
+    "pinyin": "chá",
+    "ru": "чай",
+    "category": "drink",
+    "file": "assets/drinks/tea.webp"
+  },
+  {
+    "id": "coffee",
+    "han": "咖啡",
+    "pinyin": "kāfēi",
+    "ru": "кофе",
+    "category": "drink",
+    "file": "assets/drinks/coffee.webp"
+  },
+  {
+    "id": "ramen",
+    "han": "面条",
+    "pinyin": "miàntiáo",
+    "ru": "лапша",
+    "category": "prepared_food",
+    "file": "assets/products/ramen.webp"
+  },
+  {
+    "id": "book-black",
+    "han": "黑色的书",
+    "pinyin": "hēisè de shū",
+    "ru": "чёрная книга",
+    "category": "book",
+    "file": "assets/books/book-black.webp"
+  },
+  {
+    "id": "book-light-blue",
+    "han": "浅蓝色的书",
+    "pinyin": "qiǎn lánsè de shū",
+    "ru": "светло-синяя книга",
+    "category": "book",
+    "file": "assets/books/book-light-blue.webp"
+  },
+  {
+    "id": "book-white",
+    "han": "白色的书",
+    "pinyin": "báisè de shū",
+    "ru": "белая книга",
+    "category": "book",
+    "file": "assets/books/book-white.webp"
+  },
+  {
+    "id": "book-dark-blue",
+    "han": "深蓝色的书",
+    "pinyin": "shēn lánsè de shū",
+    "ru": "тёмно-синяя книга",
+    "category": "book",
+    "file": "assets/books/book-dark-blue.webp"
+  },
+  {
+    "id": "book-gray",
+    "han": "灰色的书",
+    "pinyin": "huīsè de shū",
+    "ru": "серая книга",
+    "category": "book",
+    "file": "assets/books/book-gray.webp"
+  },
+  {
+    "id": "book-red",
+    "han": "红色的书",
+    "pinyin": "hóngsè de shū",
+    "ru": "красная книга",
+    "category": "book",
+    "file": "assets/books/book-red.webp"
+  },
+  {
+    "id": "book-purple",
+    "han": "紫色的书",
+    "pinyin": "zǐsè de shū",
+    "ru": "фиолетовая книга",
+    "category": "book",
+    "file": "assets/books/book-purple.webp"
+  },
+  {
+    "id": "water",
+    "han": "水",
+    "pinyin": "shuǐ",
+    "ru": "вода",
+    "category": "drink",
+    "file": "assets/drinks/water.webp"
+  },
+  {
+    "id": "bubbletea",
+    "han": "珍珠奶茶",
+    "pinyin": "zhēnzhū nǎichá",
+    "ru": "бабл-ти",
+    "category": "drink",
+    "file": "assets/drinks/bubbletea.webp"
+  },
+  {
+    "id": "rice",
+    "han": "米饭",
+    "pinyin": "mǐfàn",
+    "ru": "рис",
+    "category": "prepared_food",
+    "file": "assets/products/rice.png"
+  },
+  {
+    "id": "chicken",
+    "han": "鸡肉",
+    "pinyin": "jīròu",
+    "ru": "курица",
+    "category": "meat_fish",
+    "file": "assets/products/chicken.png"
+  },
+  {
+    "id": "beef",
+    "han": "牛肉",
+    "pinyin": "niúròu",
+    "ru": "говядина",
+    "category": "meat_fish",
+    "file": "assets/products/beef.png"
+  },
+  {
+    "id": "pork",
+    "han": "猪肉",
+    "pinyin": "zhūròu",
+    "ru": "свинина",
+    "category": "meat_fish",
+    "file": "assets/products/pork.png"
+  },
+  {
+    "id": "fish",
+    "han": "鱼",
+    "pinyin": "yú",
+    "ru": "рыба",
+    "category": "meat_fish",
+    "file": "assets/products/fish.png"
+  },
+  {
+    "id": "cake",
+    "han": "蛋糕",
+    "pinyin": "dàngāo",
+    "ru": "торт",
+    "category": "prepared_food",
+    "file": "assets/products/cake.webp"
+  },
+  {
+    "id": "tomato",
+    "han": "西红柿",
+    "pinyin": "xīhóngshì",
+    "ru": "помидор",
+    "category": "vegetable",
+    "file": "assets/products/tomato.png"
+  },
+  {
+    "id": "carrot",
+    "han": "胡萝卜",
+    "pinyin": "húluóbo",
+    "ru": "морковь",
+    "category": "vegetable",
+    "file": "assets/products/carrot.png"
+  },
+  {
+    "id": "cucumber",
+    "han": "黄瓜",
+    "pinyin": "huángguā",
+    "ru": "огурец",
+    "category": "vegetable",
+    "file": "assets/products/cucumber.png"
+  },
+  {
+    "id": "watermelon",
+    "han": "西瓜",
+    "pinyin": "xīguā",
+    "ru": "арбуз",
+    "category": "fruit",
+    "file": "assets/products/watermelon.png"
+  },
+  {
+    "id": "vegetables",
+    "han": "蔬菜",
+    "pinyin": "shūcài",
+    "ru": "овощи",
+    "category": "vegetable",
+    "file": "assets/products/vegetables.png"
+  },
+  {
+    "id": "fresh-apple",
+    "han": "苹果汁",
+    "pinyin": "píngguǒ zhī",
+    "ru": "яблочный сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-apple.webp"
+  },
+  {
+    "id": "ice-fresh-apple",
+    "han": "冰苹果汁",
+    "pinyin": "bīng píngguǒ zhī",
+    "ru": "яблочный сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-apple.webp"
+  },
+  {
+    "id": "fresh-orange",
+    "han": "橙汁",
+    "pinyin": "chéng zhī",
+    "ru": "апельсиновый сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-orange.webp"
+  },
+  {
+    "id": "ice-fresh-orange",
+    "han": "冰橙汁",
+    "pinyin": "bīng chéng zhī",
+    "ru": "апельсиновый сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-orange.webp"
+  },
+  {
+    "id": "fresh-grape-green",
+    "han": "绿色的葡萄汁",
+    "pinyin": "lǜsè de pútao zhī",
+    "ru": "зелёный виноградный сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-grape-green.webp"
+  },
+  {
+    "id": "ice-fresh-grape-green",
+    "han": "冰绿色的葡萄汁",
+    "pinyin": "bīng lǜsè de pútao zhī",
+    "ru": "зелёный виноградный сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-grape-green.webp"
+  },
+  {
+    "id": "fresh-grape-purple",
+    "han": "紫色的葡萄汁",
+    "pinyin": "zǐsè de pútao zhī",
+    "ru": "фиолетовый виноградный сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-grape-purple.webp"
+  },
+  {
+    "id": "ice-fresh-grape-purple",
+    "han": "冰紫色的葡萄汁",
+    "pinyin": "bīng zǐsè de pútao zhī",
+    "ru": "фиолетовый виноградный сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-grape-purple.webp"
+  },
+  {
+    "id": "fresh-mandarin",
+    "han": "橘子汁",
+    "pinyin": "júzi zhī",
+    "ru": "мандариновый сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-mandarin.webp"
+  },
+  {
+    "id": "ice-fresh-mandarin",
+    "han": "冰橘子汁",
+    "pinyin": "bīng júzi zhī",
+    "ru": "мандариновый сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-mandarin.webp"
+  },
+  {
+    "id": "fresh-watermelon",
+    "han": "西瓜汁",
+    "pinyin": "xīguā zhī",
+    "ru": "арбузный сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-watermelon.webp"
+  },
+  {
+    "id": "ice-fresh-watermelon",
+    "han": "冰西瓜汁",
+    "pinyin": "bīng xīguā zhī",
+    "ru": "арбузный сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-watermelon.webp"
+  },
+  {
+    "id": "fresh-peach",
+    "han": "桃汁",
+    "pinyin": "táo zhī",
+    "ru": "персиковый сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-peach.webp"
+  },
+  {
+    "id": "ice-fresh-peach",
+    "han": "冰桃汁",
+    "pinyin": "bīng táo zhī",
+    "ru": "персиковый сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-peach.webp"
+  },
+  {
+    "id": "fresh-pear",
+    "han": "梨汁",
+    "pinyin": "lí zhī",
+    "ru": "грушевый сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-pear.webp"
+  },
+  {
+    "id": "ice-fresh-pear",
+    "han": "冰梨汁",
+    "pinyin": "bīng lí zhī",
+    "ru": "грушевый сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-pear.webp"
+  },
+  {
+    "id": "fresh-plum",
+    "han": "李子汁",
+    "pinyin": "lǐzi zhī",
+    "ru": "сливовый сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-plum.webp"
+  },
+  {
+    "id": "ice-fresh-plum",
+    "han": "冰李子汁",
+    "pinyin": "bīng lǐzi zhī",
+    "ru": "сливовый сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-plum.webp"
+  },
+  {
+    "id": "fresh-kiwi",
+    "han": "猕猴桃汁",
+    "pinyin": "míhóutáo zhī",
+    "ru": "сок киви",
+    "category": "drink",
+    "file": "assets/drinks/fresh-kiwi.webp"
+  },
+  {
+    "id": "ice-fresh-kiwi",
+    "han": "冰猕猴桃汁",
+    "pinyin": "bīng míhóutáo zhī",
+    "ru": "сок киви со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-kiwi.webp"
+  },
+  {
+    "id": "fresh-banana",
+    "han": "香蕉汁",
+    "pinyin": "xiāngjiāo zhī",
+    "ru": "банановый сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-banana.webp"
+  },
+  {
+    "id": "ice-fresh-banana",
+    "han": "冰香蕉汁",
+    "pinyin": "bīng xiāngjiāo zhī",
+    "ru": "банановый сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-banana.webp"
+  },
+  {
+    "id": "fresh-carrot",
+    "han": "胡萝卜汁",
+    "pinyin": "húluóbo zhī",
+    "ru": "морковный сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-carrot.webp"
+  },
+  {
+    "id": "ice-fresh-carrot",
+    "han": "冰胡萝卜汁",
+    "pinyin": "bīng húluóbo zhī",
+    "ru": "морковный сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-carrot.webp"
+  },
+  {
+    "id": "blacktea",
+    "han": "红茶",
+    "pinyin": "hóngchá",
+    "ru": "чёрный чай",
+    "category": "drink",
+    "file": "assets/drinks/blacktea.png"
+  },
+  {
+    "id": "ice-blacktea",
+    "han": "冰红茶",
+    "pinyin": "bīng hóngchá",
+    "ru": "чёрный чай со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-blacktea.webp"
+  },
+  {
+    "id": "greentea",
+    "han": "绿茶",
+    "pinyin": "lǜchá",
+    "ru": "зелёный чай",
+    "category": "drink",
+    "file": "assets/drinks/greentea.png"
+  },
+  {
+    "id": "ice-greentea",
+    "han": "冰绿茶",
+    "pinyin": "bīng lǜchá",
+    "ru": "зелёный чай со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-greentea.webp"
+  },
+  {
+    "id": "flowertea",
+    "han": "花茶",
+    "pinyin": "huāchá",
+    "ru": "цветочный чай",
+    "category": "drink",
+    "file": "assets/drinks/flowertea.png"
+  },
+  {
+    "id": "ice-flowertea",
+    "han": "冰花茶",
+    "pinyin": "bīng huāchá",
+    "ru": "цветочный чай со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-flowertea.webp"
+  },
+  {
+    "id": "milktea",
+    "han": "奶茶",
+    "pinyin": "nǎichá",
+    "ru": "чай с молоком",
+    "category": "drink",
+    "file": "assets/drinks/milktea.png"
+  },
+  {
+    "id": "ice-milktea",
+    "han": "冰奶茶",
+    "pinyin": "bīng nǎichá",
+    "ru": "чай с молоком со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-milktea.webp"
+  },
+  {
+    "id": "milkcoffee",
+    "han": "牛奶咖啡",
+    "pinyin": "niúnǎi kāfēi",
+    "ru": "кофе с молоком",
+    "category": "drink",
+    "file": "assets/drinks/milkcoffee.png"
+  },
+  {
+    "id": "ice-milkcoffee",
+    "han": "冰牛奶咖啡",
+    "pinyin": "bīng niúnǎi kāfēi",
+    "ru": "кофе с молоком со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-milkcoffee.png"
+  },
+  {
+    "id": "ice-water",
+    "han": "冰水",
+    "pinyin": "bīng shuǐ",
+    "ru": "вода со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-water.webp"
+  },
+  {
+    "id": "ice-bubbletea",
+    "han": "冰珍珠奶茶",
+    "pinyin": "bīng zhēnzhū nǎichá",
+    "ru": "бабл-ти со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-bubbletea.webp"
+  },
+  {
+    "id": "ice-milk",
+    "han": "冰牛奶",
+    "pinyin": "bīng niúnǎi",
+    "ru": "молоко со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-milk.webp"
+  },
+  {
+    "id": "ice-soda",
+    "han": "冰汽水",
+    "pinyin": "bīng qìshuǐ",
+    "ru": "лимонад со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-soda.webp"
+  },
+  {
+    "id": "ice-coffee",
+    "han": "冰咖啡",
+    "pinyin": "bīng kāfēi",
+    "ru": "кофе со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-coffee.png"
+  },
+  {
+    "id": "ice-juice",
+    "han": "冰果汁",
+    "pinyin": "bīng guǒzhī",
+    "ru": "сок со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-fresh-carrot.webp"
+  },
+  {
+    "id": "ice-tea",
+    "han": "冰茶",
+    "pinyin": "bīng chá",
+    "ru": "чай со льдом",
+    "category": "drink",
+    "file": "assets/drinks/ice-blacktea.webp"
+  },
+  {
+    "id": "fresh-grape",
+    "han": "葡萄汁",
+    "pinyin": "pútao zhī",
+    "ru": "виноградный сок",
+    "category": "drink",
+    "file": "assets/drinks/fresh-grape.webp"
+  },
+  {
+    "id": "ice",
+    "han": "冰块",
+    "pinyin": "bīngkuài",
+    "ru": "лёд",
+    "category": "other",
+    "file": "assets/other/ice.png"
+  },
+  {
+    "id": "dad",
+    "han": "爸爸",
+    "pinyin": "bàba",
+    "ru": "Папа",
+    "category": "family",
+    "file": "assets/family/dad.png"
+  },
+  {
+    "id": "dad-portrait",
+    "han": "爸爸",
+    "pinyin": "bàba",
+    "ru": "Папа",
+    "category": "family_portrait",
+    "file": "assets/family/dad-portrait.webp"
+  },
+  {
+    "id": "mom",
+    "han": "妈妈",
+    "pinyin": "māma",
+    "ru": "Мама",
+    "category": "family",
+    "file": "assets/family/mom.png"
+  },
+  {
+    "id": "mom-portrait",
+    "han": "妈妈",
+    "pinyin": "māma",
+    "ru": "Мама",
+    "category": "family_portrait",
+    "file": "assets/family/mom-portrait.webp"
+  },
+  {
+    "id": "teen",
+    "han": "姐姐",
+    "pinyin": "jiějie",
+    "ru": "Старшая сестра",
+    "category": "family",
+    "file": "assets/family/teen.png"
+  },
+  {
+    "id": "teen-portrait",
+    "han": "姐姐",
+    "pinyin": "jiějie",
+    "ru": "Старшая сестра",
+    "category": "family_portrait",
+    "file": "assets/family/teen-portrait.webp"
+  },
+  {
+    "id": "brother",
+    "han": "哥哥",
+    "pinyin": "gēge",
+    "ru": "Старший брат",
+    "category": "family",
+    "file": "assets/family/brother.png"
+  },
+  {
+    "id": "brother-portrait",
+    "han": "哥哥",
+    "pinyin": "gēge",
+    "ru": "Старший брат",
+    "category": "family_portrait",
+    "file": "assets/family/brother-portrait.webp"
+  },
+  {
+    "id": "sister",
+    "han": "妹妹",
+    "pinyin": "mèimei",
+    "ru": "Младшая сестра",
+    "category": "family",
+    "file": "assets/family/sister.png"
+  },
+  {
+    "id": "sister-portrait",
+    "han": "妹妹",
+    "pinyin": "mèimei",
+    "ru": "Младшая сестра",
+    "category": "family_portrait",
+    "file": "assets/family/sister-portrait.webp"
+  },
+  {
+    "id": "boy",
+    "han": "弟弟",
+    "pinyin": "dìdi",
+    "ru": "Младший брат",
+    "category": "family",
+    "file": "assets/family/boy.png"
+  },
+  {
+    "id": "boy-portrait",
+    "han": "弟弟",
+    "pinyin": "dìdi",
+    "ru": "Младший брат",
+    "category": "family_portrait",
+    "file": "assets/family/boy-portrait.webp"
+  },
+  {
+    "id": "cat",
+    "han": "猫",
+    "pinyin": "māo",
+    "ru": "Кот",
+    "category": "animals",
+    "file": "assets/animals/cat.webp"
+  },
+  {
+    "id": "cat-portrait",
+    "han": "猫",
+    "pinyin": "māo",
+    "ru": "Кот",
+    "category": "animals_portrait",
+    "file": "assets/animals/cat-portrait.webp"
+  },
+  {
+    "id": "husky",
+    "han": "狗",
+    "pinyin": "gǒu",
+    "ru": "Собака",
+    "category": "animals",
+    "file": "assets/animals/husky.webp"
+  },
+  {
+    "id": "husky-portrait",
+    "han": "狗",
+    "pinyin": "gǒu",
+    "ru": "Собака",
+    "category": "animals_portrait",
+    "file": "assets/animals/husky-portrait.webp"
+  },
+  {
+    "id": "rabbit-white",
+    "han": "白色的兔子",
+    "pinyin": "báisè de tùzi",
+    "ru": "Белый кролик",
+    "category": "animals",
+    "file": "assets/animals/rabbit-white.webp"
+  },
+  {
+    "id": "rabbit-white-portrait",
+    "han": "白色的兔子",
+    "pinyin": "báisè de tùzi",
+    "ru": "Белый кролик",
+    "category": "animals_portrait",
+    "file": "assets/animals/rabbit-white-portrait.webp"
+  },
+  {
+    "id": "rabbit-gray",
+    "han": "灰色的兔子",
+    "pinyin": "huīsè de tùzi",
+    "ru": "Серый кролик",
+    "category": "animals",
+    "file": "assets/animals/rabbit-gray.webp"
+  },
+  {
+    "id": "rabbit-gray-portrait",
+    "han": "灰色的兔子",
+    "pinyin": "huīsè de tùzi",
+    "ru": "Серый кролик",
+    "category": "animals_portrait",
+    "file": "assets/animals/rabbit-gray-portrait.webp"
+  },
+  {
+    "id": "turtle-big",
+    "han": "大乌龟",
+    "pinyin": "dà wūguī",
+    "ru": "Большая черепаха",
+    "category": "animals",
+    "file": "assets/animals/turtle-big.webp"
+  },
+  {
+    "id": "turtle-big-portrait",
+    "han": "大乌龟",
+    "pinyin": "dà wūguī",
+    "ru": "Большая черепаха",
+    "category": "animals_portrait",
+    "file": "assets/animals/turtle-big-portrait.webp"
+  },
+  {
+    "id": "turtle-brown",
+    "han": "棕色的乌龟",
+    "pinyin": "zōngsè de wūguī",
+    "ru": "Коричневая черепаха",
+    "category": "animals",
+    "file": "assets/animals/turtle-brown.webp"
+  },
+  {
+    "id": "turtle-brown-portrait",
+    "han": "棕色的乌龟",
+    "pinyin": "zōngsè de wūguī",
+    "ru": "Коричневая черепаха",
+    "category": "animals_portrait",
+    "file": "assets/animals/turtle-brown-portrait.webp"
+  },
+  {
+    "id": "turtle-green",
+    "han": "绿色的乌龟",
+    "pinyin": "lǜsè de wūguī",
+    "ru": "Зелёная черепаха",
+    "category": "animals",
+    "file": "assets/animals/turtle-green.webp"
+  },
+  {
+    "id": "turtle-green-portrait",
+    "han": "绿色的乌龟",
+    "pinyin": "lǜsè de wūguī",
+    "ru": "Зелёная черепаха",
+    "category": "animals_portrait",
+    "file": "assets/animals/turtle-green-portrait.webp"
+  },
+  {
+    "id": "turtle-gold",
+    "han": "黄色的乌龟",
+    "pinyin": "huángsè de wūguī",
+    "ru": "Жёлтая черепаха",
+    "category": "animals",
+    "file": "assets/animals/turtle-gold.webp"
+  },
+  {
+    "id": "turtle-gold-portrait",
+    "han": "黄色的乌龟",
+    "pinyin": "huángsè de wūguī",
+    "ru": "Жёлтая черепаха",
+    "category": "animals_portrait",
+    "file": "assets/animals/turtle-gold-portrait.webp"
+  }
+]
